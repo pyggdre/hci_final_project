@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shop - Pyggthrift</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <img src="logo.png">
+    <h1>Pyggthrift</h1>
+</header>
+
+<nav>
+    <a href="Home.html">Home</a>
+    <a href="About.html">About</a>
+    <a href="Shop.html">Shop</a>
+    <a href="Contact.html">Contact</a>
+</nav>
+
+<div class="container">
+    <h2>Shop</h2>
+
+    <div class="products">
+
+        <!-- TSHIRTS -->
+        <div class="product">
+            <img src="tshirt1.jpg">
+            <div class="product-info">
+                <h3>Tapout versus tee</h3>
+                <p class="price">₱750</p>
+                <button onclick="addToCart('Tapout versus tee',750)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="tshirt2.jpg">
+            <div class="product-info">
+                <h3>Tapout scraped tee</h3>
+                <p class="price">₱900</p>
+                <button onclick="addToCart('Tapout scraped tee',900)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="tshirt3.jpg">
+            <div class="product-info">
+                <h3>Tapout no surrender tee</h3>
+                <p class="price">₱800</p>
+                <button onclick="addToCart('Tapout no surrender tee',800)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="tshirt4.jpg">
+            <div class="product-info">
+                <h3>Affliction relinquish tee</h3>
+                <p class="price">₱1000</p>
+                <button onclick="addToCart('Affliction relinquish tee',1000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="tshirt5.jpg">
+            <div class="product-info">
+                <h3>Affliction Reliese Bamboo tee </h3>
+                <p class="price">₱900</p>
+                <button onclick="addToCart('Affliction Reliese Bamboo tee ',900)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="tshirt6.jpg">
+            <div class="product-info">
+                <h3>Affliction crows tee</h3>
+                <p class="price">₱800</p>
+                <button onclick="addToCart('Affliction crows tee',800)">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- PANTS -->
+        <div class="product">
+            <img src="pants1.jpg">
+            <div class="product-info">
+                <h3>Jnco crossbones pants tigers</h3>
+                <p class="price">₱4000</p>
+                <button onclick="addToCart('Jnco crossbones pants tigers',4000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="pants2.png">
+            <div class="product-info">
+                <h3>Jnco buddhas pants</h3>
+                <p class="price">₱3500</p>
+                <button onclick="addToCart('Jnco buddhas pants',3500)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="pants3.jpg">
+            <div class="product-info">
+                <h3>Southpole red tabs pants</h3>
+                <p class="price">₱3000</p>
+                <button onclick="addToCart('Southpole red tabs pants',3000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- JORTS -->
+        <div class="product">
+            <img src="jorts1.jpg">
+            <div class="product-info">
+                <h3>Southpole red tabs jorts</h3>
+                <p class="price">₱700</p>
+                <button onclick="addToCart('Southpole red tabs jorts',700)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="jorts2.png">
+            <div class="product-info">
+                <h3>Jnco bulldog jorts</h3>
+                <p class="price">₱3000</p>
+                <button onclick="addToCart('Jnco bulldog jorts',3000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="jorts3.jpg">
+            <div class="product-info">
+                <h3>Jnco flame crown jorts</h3>
+                <p class="price">₱3500</p>
+                <button onclick="addToCart('Jnco flame crown jorts',3500)">Add to Cart</button>
+            </div>
+        </div>
+
+        <!-- ELECTRONICS -->
+        <div class="product">
+            <img src="camcorder.jpg">
+            <div class="product-info">
+                <h3>Mustek DV5500 camcorder</h3>
+                <p class="price">₱800</p>
+                <button onclick="addToCart('Camcorder',800)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="digicam.jpg">
+            <div class="product-info">
+                <h3>Sony Cybershot DSC-T500</h3>
+                <p class="price">₱2000</p>
+                <button onclick="addToCart('Digicam',2000)">Add to Cart</button>
+            </div>
+        </div>
+
+        <div class="product">
+            <img src="console.jpg">
+            <div class="product-info">
+                <h3>Xbox360 console</h3>
+                <p class="price">₱5000</p>
+                <button onclick="addToCart('Console',5000)">Add to Cart</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- CART -->
+    <div class="cart">
+        <h3>🛒 Cart</h3>
+        <ul id="cart-list"></ul>
+        <h3>Total: ₱<span id="total">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Pyggthrift</p>
+</footer>
+
+<script>
+let total = 0;
+
+function addToCart(name, price) {
+    const list = document.getElementById("cart-list");
+    const item = document.createElement("li");
+    item.textContent = name + " - ₱" + price;
+    list.appendChild(item);
+
+    total += price;
+    document.getElementById("total").textContent = total;
+}
+
+function checkout() {
+    alert("Checkout successful! Total: ₱" + total);
+}
+</script>
+
+</body>
+</html>
